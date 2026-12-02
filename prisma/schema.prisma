@@ -11,3 +11,26 @@ generator client {
 datasource db {
   provider = "mysql"
 }
+
+enum CakeType {
+  chocolate
+  strawberry
+  drummer
+}
+
+model Cake {
+  id Int @id @default(autoincrement())
+  name String
+  price Int
+  meret Int
+  fajta CakeType
+  lactoseFree Boolean @default(false)
+}
+
+model IceCream {
+  id Int @id @default(autoincrement())
+  name String
+  price Int
+  weight Float
+  sugarFree Boolean
+}
